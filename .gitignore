@@ -1,0 +1,25 @@
+# Keil MDK 编译产物
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.html
+*.lst
+*.dep
+*.uvguix.*
+*.uvoptx
+*.bak
+*.ddl
+*.lnp
+*.plg
+*.Scr
+
+# Keil 生成目录
+MDK-ARM/*/RTE/
+MDK-ARM/*/DebugConfig/
+MDK-ARM/*/Listings/
+MDK-ARM/*/Objects/
